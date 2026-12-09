@@ -1,0 +1,2 @@
+# RiddOCR Samkat licenses
+# HWID|Name|Expires|Status
