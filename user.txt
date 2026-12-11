@@ -1,3 +1,4 @@
 # RiddOCR Samkat licenses
 # HWID|Name|Expires|Status
 327E-4427-5911-7818|Rehan|2029-12-31|on
+1526-BDC2-2319-4C55|Rehan2|2029-12-31|on
